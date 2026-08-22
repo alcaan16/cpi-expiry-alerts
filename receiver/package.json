@@ -1,0 +1,13 @@
+{
+  "name": "p3-alertas-caducidad-receiver",
+  "version": "1.0.0",
+  "description": "Aplicacion externa receptora del iFlow de P3: recibe datos de lote y caducidad y genera alertas de vida util.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

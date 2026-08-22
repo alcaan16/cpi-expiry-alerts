@@ -1,0 +1,148 @@
+{
+  "@odata.context": "$metadata#Receipt(_Item(_Batch()))",
+  "value": [
+    {
+      "ReceiptUuid": "2eee8353-c387-1fd1-a49e-840544751c50",
+      "ReceiptNumber": "0000000001",
+      "SupplierId": "PROV001",
+      "SupplierName": "Avicola del Sur, S.L.",
+      "DeliveryNote": "ALB-2026-004812",
+      "ReceiptDate": "2026-08-05",
+      "PlantId": "1000",
+      "OverallStatus": "1",
+      "TotalQuantity": 820.000,
+      "TotalUnit": "ST",
+      "TotalWeight": 1885.400,
+      "WeightUnit": "KG",
+      "IsActiveEntity": true,
+      "_Item": [
+        {
+          "ItemUuid": "2eee8353-c387-1fd1-a49e-840544753c50",
+          "ReceiptUuid": "2eee8353-c387-1fd1-a49e-840544751c50",
+          "ItemNumber": "10",
+          "MaterialId": "MAT001",
+          "MaterialName": "Pollo entero fresco",
+          "IsActiveEntity": true,
+          "_Batch": [
+            {
+              "BatchUuid": "2eee8353-c387-1fd1-a49e-84054475bc50",
+              "BatchNumber": "202608050001",
+              "SupplierBatch": "L-AVS-260803-A",
+              "ProductionDate": "2026-08-04",
+              "ExpiryDate": "2026-08-12",
+              "QtyUnits": 500.000,
+              "BaseUnit": "ST",
+              "QtyWeight": 748.200,
+              "WeightUnit": "KG",
+              "BatchStatus": "1",
+              "IsActiveEntity": true
+            }
+          ]
+        },
+        {
+          "ItemUuid": "2eee8353-c387-1fd1-a49e-840544755c50",
+          "ReceiptUuid": "2eee8353-c387-1fd1-a49e-840544751c50",
+          "ItemNumber": "20",
+          "MaterialId": "MAT002",
+          "MaterialName": "Pechuga de pavo fresca",
+          "IsActiveEntity": true,
+          "_Batch": [
+            {
+              "BatchUuid": "2eee8353-c387-1fd1-a49e-84054475dc50",
+              "BatchNumber": "202608050002",
+              "SupplierBatch": "L-PVC-260802-K",
+              "ProductionDate": "2026-08-03",
+              "ExpiryDate": "2026-08-13",
+              "QtyUnits": 320.000,
+              "BaseUnit": "ST",
+              "QtyWeight": 1137.200,
+              "WeightUnit": "KG",
+              "BatchStatus": "1",
+              "IsActiveEntity": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ReceiptUuid": "2eee8353-c387-1fd1-a49e-840544757c50",
+      "ReceiptNumber": "0000000002",
+      "SupplierId": "PROV002",
+      "SupplierName": "Carnicas Guadalquivir, S.A.",
+      "DeliveryNote": "ALB-2026-004813",
+      "ReceiptDate": "2026-08-05",
+      "PlantId": "1000",
+      "OverallStatus": "2",
+      "TotalQuantity": 160.000,
+      "TotalUnit": "ST",
+      "TotalWeight": 702.500,
+      "WeightUnit": "KG",
+      "IsActiveEntity": true,
+      "_Item": [
+        {
+          "ItemUuid": "2eee8353-c387-1fd1-a49e-840544759c50",
+          "ReceiptUuid": "2eee8353-c387-1fd1-a49e-840544757c50",
+          "ItemNumber": "10",
+          "MaterialId": "MAT003",
+          "MaterialName": "Panceta de cerdo",
+          "IsActiveEntity": true,
+          "_Batch": [
+            {
+              "BatchUuid": "2eee8353-c387-1fd1-a49e-84054475fc50",
+              "BatchNumber": "202608050003",
+              "SupplierBatch": "L-CGQ-260801-3",
+              "ProductionDate": "2026-08-02",
+              "ExpiryDate": "2026-08-14",
+              "QtyUnits": 160.000,
+              "BaseUnit": "ST",
+              "QtyWeight": 702.500,
+              "WeightUnit": "KG",
+              "BatchStatus": "3",
+              "IsActiveEntity": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ReceiptUuid": "52fa139e-7005-1fd1-a4a0-3011d7e01fa7",
+      "ReceiptNumber": "",
+      "SupplierId": "",
+      "SupplierName": "",
+      "DeliveryNote": "",
+      "ReceiptDate": null,
+      "PlantId": "",
+      "OverallStatus": "1",
+      "TotalQuantity": 0.000,
+      "TotalUnit": "",
+      "TotalWeight": 0.000,
+      "WeightUnit": "",
+      "IsActiveEntity": false,
+      "_Item": [
+        {
+          "ItemUuid": "52fa139e-7005-1fd1-a4a0-30f520fbdfa7",
+          "ReceiptUuid": "52fa139e-7005-1fd1-a4a0-3011d7e01fa7",
+          "ItemNumber": "10",
+          "MaterialId": "",
+          "MaterialName": "",
+          "IsActiveEntity": false,
+          "_Batch": [
+            {
+              "BatchUuid": "2eee8353-c387-1fd1-a4a1-eda0ccbd3c50",
+              "BatchNumber": "202608050004",
+              "SupplierBatch": "20260805",
+              "ProductionDate": "2026-08-02",
+              "ExpiryDate": null,
+              "QtyUnits": 320.000,
+              "BaseUnit": "ST",
+              "QtyWeight": 690.000,
+              "WeightUnit": "KG",
+              "BatchStatus": "",
+              "IsActiveEntity": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
