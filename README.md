@@ -1,3 +1,6 @@
+#### Parte de un portfolio de tres proyectos sobre el mismo hilo funcional — recepción → lote → FEFO → alerta de caducidad. Ver el conjunto en [alcaan16.es](https://alcaan16.es/)
+---
+
 # cpi-expiry-alerts
 
 Integración entre una recepción de mercancía con lote (SAP BTP ABAP Environment / RAP)
