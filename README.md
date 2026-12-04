@@ -69,11 +69,12 @@ en ese lado. La llamada HTTPS del iFlow sale de la nube de Integration Suite, cr
 Internet, y llega a un proceso corriendo en un portátil — igual de real que llegar
 a cualquier otro servicio expuesto.
 
-**Los códigos de estado de la API de origen no están documentados.** `OverallStatus`,
-`ItemStatus` y `BatchStatus` llegan como códigos numéricos de un solo carácter sin
-catálogo de valores disponible. Este proyecto no los interpreta ni los traduce —
-un mapeo futuro tendría que confirmar su significado antes de usarlos en lógica de
-negocio.
+**Los códigos de estado no viajan al receptor.** `OverallStatus`, `ItemStatus` y
+`BatchStatus` llegan como códigos de un carácter. Su significado está documentado en
+[`zgr-goods-receipt/docs/reglas-negocio.md`](https://github.com/alcaan16/zgr-goods-receipt/blob/main/docs/reglas-negocio.md)
+(por ejemplo, lote `1` Libre y `2` Bloqueado), pero el receptor solo clasifica por
+fecha de caducidad, así que el mapeo no los usa. Si el receptor tuviera que descartar
+lotes bloqueados, bastaría con añadir `BatchStatus` al script 02.
 
 **`Batch.ReceiptUuid` no es fiable en entidades activas.** En la respuesta de la API,
 ese campo llega a `00000000-0000-0000-0000-000000000000` en registros activos —

@@ -18,6 +18,7 @@
  */
 
 import com.sap.gateway.ip.core.customdev.util.Message
+import groovy.json.JsonOutput
 
 Message processData(Message message) {
     def exception = message.getProperty("CamelExceptionCaught")
@@ -25,7 +26,8 @@ Message processData(Message message) {
 
     println "[P3 - Alertas de caducidad] Fallo en el envio al receptor: ${errorMsg}"
 
-    message.setBody("""{"error": "No se pudo entregar la alerta de caducidad", "detalle": "${errorMsg}"}""")
+    // JsonOutput escapa comillas y saltos de linea del mensaje de error
+    message.setBody(JsonOutput.toJson([error: "No se pudo entregar la alerta de caducidad", detalle: errorMsg]))
     message.setHeader("Content-Type", "application/json")
 
     return message
