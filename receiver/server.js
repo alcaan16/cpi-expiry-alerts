@@ -3,7 +3,7 @@
  *
  * Aplicacion externa de destino del iFlow de Integration Suite. Recibe
  * un registro por lote (ya aplanado desde Receipt > Item > Batch por el
- * Message Mapping del iFlow), calcula los dias que quedan hasta la
+ * script Groovy 02 del iFlow), calcula los dias que quedan hasta la
  * caducidad y clasifica cada lote en caducado / proximo a caducar / ok.
  *
  * Contrato de entrada (nombres tomados de la API real de P1 tras el
